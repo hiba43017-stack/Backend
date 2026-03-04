@@ -2,14 +2,14 @@
 __pycache__/
 *.py[cod]
 *$py.class
-.venv/
-venv/
-ENV/
-env/
+# .venv/  <-- Commented out to include
+# venv/
+# ENV/
+# env/
 .env
 
 # Django
-db.sqlite3
+# db.sqlite3 <-- Commented out to include
 media/
 staticfiles/
 
